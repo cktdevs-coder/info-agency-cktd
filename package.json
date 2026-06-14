@@ -1,0 +1,9 @@
+{
+  "name": "telegram-agency-bot",
+  "version": "1.0.0",
+  "description": "Professional Web Dev Agency Bot",
+  "main": "api/bot.js",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
